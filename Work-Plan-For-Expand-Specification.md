@@ -6,6 +6,8 @@ Every package contains a list of `Requirements`, a `Review of The Important Prob
 
 ### Package-1
 ***
+> I assume the phrase `Collateral onboarding controlled by governance` in the bounty specification is the equivalent of adding a new pool to our protocol. 
+
 Adding a new pool should be controlled by governance voting. The requirements for this functionality is as follows;
 * The votes need to be counted in a weighted manner.
 * The number of voters should be determined dynamically as only token holders with a certain amount or higher will be allowed to vote.
@@ -26,16 +28,10 @@ In order to match above requirements, a new electorate contract should be implem
      1. Technical problems during implementation.
      2. Agreeing on a product behavior or a security trade-off with Agoric engineering team.
      3. Getting the new governance component validated by Agoric engineering team.
-     > The risk factors number two and three are dangerous and can lead to delays that are more than a few days because finding a time slot that works for both parties or getting the Agoric team take a look at the problem that blocks us sometimes can take while.
+     > The risk factors number two and three are dangerous and can lead to delays that are more than a few days because finding a time slot that works for both parties or getting the Agoric team take a look at the problem that blocks us can sometimes take while.
+* Currently there's no sample usage of `apiGovernance` feature as I can find. If there's a bug or a problem related to this we might need re-design or get blocked all together.
 
-
-
-
-
-
-
-
-
-
-
+### Package-2
+***
+__*Work In Progress*__
 
