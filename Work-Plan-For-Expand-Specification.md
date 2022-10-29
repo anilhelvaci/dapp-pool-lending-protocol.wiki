@@ -1,5 +1,9 @@
 This page contains a technical analysis for the functionality requested in [Expanded Lending Pool Bounty Specification](https://github.com/Agoric/agoric-sdk/issues/6406). The work is split into packages.
 
+Every package contains a list of `Requirements`, a `Review of The Important Problems`, a `Time Estimation`, an `Estimated Effort Point`  and a list of `Risk Factors`.
+
+> `Estimated Effort Point` tries to estimate the effort for the package and the total effort for all packages is equal to 100 points.
+
 ### Package-1
 ***
 Adding a new pool should be controlled by governance voting. The requirements for this functionality is as follows;
