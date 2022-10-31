@@ -13,12 +13,13 @@ Adding a new pool should be controlled by governance voting. The requirements fo
 * The number of voters should be determined dynamically as only token holders with a certain amount or higher will be allowed to vote.
 * The ability to pose a new question should be handled dynamically as only token holders with a certain amount or higher will be allowed to vote. 
 * The `apiGovernance` feature of the governance package should be used.
+* The governed api should control the `addNewPoolType` method.
 
 In order to match above requirements, a new electorate contract should be implemented as there is no contract that currently has the abilities for requirement number two and three. Since we're going to implement and use a new component on top of the existing `governance` package, there needs to be a validation from the Agoric engineering team, namely Chris Hibbert as he mostly implemented `governance` package.
 
 
 #### Time Estimation
-8 working days, 8 x 8 = 64 working hours.
+10 working days, 10 x 8 = 80 working hours.
 
 #### Estimated Effort Point
 30 Points
@@ -33,5 +34,30 @@ In order to match above requirements, a new electorate contract should be implem
 
 ### Package-2
 ***
-__*Work In Progress*__
+
+Implement the risk controls listed in the bounty specification other than the first one since it is done in the first package;
+* Below risk controls should be variables in the `ParamManager` of specific pools;
+     1. Individual assets can be marked borrowable or non-borrowable
+     2. Individual assets can be marked usable as collateral or not
+     3. Limit can be set on supply accepted per collateral
+* (!Optional) Manage the above risk controls via governance voting.
+     > Discuss this with Agoric team, let them it will take some additional time to implement this.
+
+#### Time Estimation
+5 working days, 5 x 8 = 40 working hours.
+
+3 additioal working days, 3 x 8 = 24 working hours, if Agoric team wants governance voting for the risk controls.
+
+#### Estimated Effort Point
+15 Points if no governance voting, 24 points if governance voting implemented.
+
+#### Risk Factors
+* The risk control: `Limit can be set on supply accepted per collateral` is not very clear right now, I did my estimations assuming it's something like `Minimum collateral accepted per loan`. If there's more to it, this might mean a more complex logic which will expand the implementation process. But I consider this as a <ins>low risk</ins>.
+
+### Package-3
+***
+
+
+
+
 
