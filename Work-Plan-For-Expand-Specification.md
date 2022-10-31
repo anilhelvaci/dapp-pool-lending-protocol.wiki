@@ -2,7 +2,7 @@ This page contains a technical analysis for the functionality requested in [Expa
 
 Every package contains a list of `Requirements`, a `Review of The Important Problems`, a `Time Estimation`, an `Estimated Effort Point`  and a list of `Risk Factors`.
 
-> `Estimated Effort Point` tries to estimate the effort for the package and the total effort for all packages is equal to 100 points.
+> `Estimated Effort Point` tries to estimate the effort for the package in terms of engineering and technical challenges over a scale of 100.
 
 ### Package-1
 ***
@@ -22,7 +22,7 @@ In order to match above requirements, a new electorate contract should be implem
 10 working days, 10 x 8 = 80 working hours.
 
 #### Estimated Effort Point
-30 Points
+50 Points
 
 #### Risk Factors
 * Adding a new component on top of existing `governance` package.
@@ -49,7 +49,7 @@ Implement the risk controls listed in the bounty specification other than the fi
 3 additioal working days, 3 x 8 = 24 working hours, if Agoric team wants governance voting for the risk controls.
 
 #### Estimated Effort Point
-15 Points if no governance voting, 24 points if governance voting implemented.
+30 Points if no governance voting, 40 points if governance voting implemented.
 
 #### Risk Factors
 * The risk control: `Limit can be set on supply accepted per collateral` is not very clear right now, I did my estimations assuming it's something like `Minimum collateral accepted per loan`. If there's more to it, this might mean a more complex logic which will expand the implementation process. But I consider this as a <ins>low risk</ins>.
