@@ -117,6 +117,3 @@ Can't estimate an effort point until further clarification on topics listed in r
 
 #### Risk Factors
 * If I'm required to use the wallet-connection package in the sdk this might mean a lot of refactoring to the existing code.
-
-
-
