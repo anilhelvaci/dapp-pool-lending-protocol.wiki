@@ -10,7 +10,7 @@ Every package contains a list of `Requirements`, a `Review of The Important Prob
 
 Adding a new pool should be controlled by governance voting. The requirements for this functionality is as follows;
 * The votes need to be counted in a weighted manner.
-* The number of voters should be determined dynamically as only token holders with a certain amount or higher will be allowed to vote.
+* The number of voters should be determined dynamically as only token holders with a certain amount or higher will be allowed to vote. Or is it?
 * The ability to pose a new question should be handled dynamically as only token holders with a certain amount or higher will be allowed to vote. 
 * The `apiGovernance` feature of the governance package should be used.
 * The governed api should control the `addNewPoolType` method.
